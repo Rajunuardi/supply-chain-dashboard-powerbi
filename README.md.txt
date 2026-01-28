@@ -1,6 +1,6 @@
 # 📦 Supply Chain Performance & Profitability Analysis Dashboard
 
-![Dashboard Preview](images/dashboard_main.png)
+![Dashboard Preview](images/dashboard_main.jpg)
 
 ---
 
@@ -109,3 +109,4 @@ Key measures developed include:
 ├── docs/                       # PDF Export & Documentation
 ├── images/                     # Dashboard Screenshots & Model View
 └── Supply_Chain_Analysis.pbix   # Main Power BI Dashboard File
+
