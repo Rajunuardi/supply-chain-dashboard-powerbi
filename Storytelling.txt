@@ -1,0 +1,18 @@
+🎙️ Proyek: Pusat Kontrol Eksekutif Rantai Pasokan
+1. Situasi (Latar Belakang)
+"Di proyek ini, saya berperan sebagai Data Analyst yang dihadapkan pada tantangan pengolahan data logistik perusahaan yang masih terfragmentasi. Data transaksi pengiriman, tarif kurir, dan biaya operasional gudang yang tersimpan dalam tabel-tabel terpisah di Excel. Akibatnya, manajemen kesulitan mendapatkan gambaran keseluruhan mengenai profitabilitas bersih karena biaya variabel logistik tidak dihitung secara otomatis dan akurat."
+
+2. Tugas (Tugas & Tantangan)
+"Tugas utama saya adalah membangun sebuah Executive Dashboard di Power BI yang mampu mengintegrasikan seluruh data tersebut. Saya harus data yang tadinya statistik (hanya memastikan menumpuk di satu bulan) menjadi laporan tren tahunan yang dinamis, serta membangun model data yang mampu melakukan kalkulasi biaya lintas tabel secara presisi."
+
+3. Tindakan (Langkah Teknis yang Saya Ambil)
+"Untuk menyelesaikan tugas tersebut, saya melakukan tiga langkah strategi:
+
+Transformasi Data : Saya menggunakan Power Query untuk membersihkan data dan menerapkan logika distribusi tanggal agar tren bulanan sepanjang tahun 2013 dapat terlihat dengan dinamis.
+
+Pemodelan Data Tingkat Lanjut : Saya membangun hubungan antar tabel menggunakan skema Star Schema . Karena tidak ada kunci unik bawaan, saya menciptakan Key_Link —sebuah kunci komposit yang menggabungkan atribut Kurir, Pelabuhan Asal, dan Pelabuhan Tujuan—untuk menghubungkan tabel transaksi dengan tabel referensi harga.
+
+DAX Engineering : Saya menulis rumus cerdas menggunakan fungsi SUMXdan RELATEDuntuk menghitung biaya pengiriman variabel berdasarkan unit yang dikirim. Saya juga menerapkan fungsi COALESCEuntuk manajemen nilai null , sehingga tampilan kartu KPI di dashboard tetap bersih dan profesional tanpa indikator (Kosong) ."
+
+4. Hasil (Hasil Akhir & Dampak)
+"Hasil akhirnya adalah sebuah dashboard interaktif yang memberikan visibilitas penuh bagi para eksekutif. Dashboard ini menampilkan metrik utama seperti Total Volume, Shipping Expenditure, hingga Net Estimation Profit secara real-time . Kini, manajemen dapat melepaskan efisiensi mitra kurir melalui fitur Carrier Selection dan menggabungkan beban kerja di setiap pabrik melalui Warehouse Throughput hanya dengan beberapa klik."
